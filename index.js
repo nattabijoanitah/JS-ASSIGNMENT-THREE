@@ -46,3 +46,4 @@ console.log("the first number is: " + num1); //getting the first number from the
 console.log("the second number is: " + num2); //getting the second number from the user and printing it to the console
 console.log("the third number is: " + num3); //getting the third number from the user and printing it to the console
 console.log("The maximum of the three numbers is: " + maxOfThreeNumbers(num1, num2, num3));     //getting the maximum of the three numbers by calling the maxOfThreeNumbers function and printing the result to the console
+
